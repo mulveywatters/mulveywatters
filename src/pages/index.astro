@@ -58,6 +58,22 @@ const year = new Date().getFullYear();
 				</div>
 			</section>
 
+			<section id="frankie" class="project project-frankie" aria-labelledby="frankie-title">
+				<div class="project-inner shell">
+					<div class="project-copy">
+						<p class="project-label">A very small cat burglary</p>
+						<h2 id="frankie-title">Frankie’s Midnight Heist</h2>
+						<p>Help Frankie, a ginger cat with questionable intentions, sneak through five pixel-art levels. It starts with a treat in the kitchen and ends with a rooftop showdown.</p>
+						<ul class="tags" aria-label="Frankie’s Midnight Heist highlights"><li>Browser game</li><li>Canvas &amp; JavaScript</li><li>No sign-in</li></ul>
+						<a class="project-link" href="https://frankie.mulveywatters.ie/">Play Frankie’s Midnight Heist <span aria-hidden="true">→</span></a>
+					</div>
+					<figure class="frankie-stage">
+						<img src="/images/frankie-rooftop.svg" alt="Frankie, a ginger cat, faces a black cat on moonlit pixel-art rooftops" width="320" height="208" loading="lazy" decoding="async" />
+						<figcaption>Level 5 · The Black Cat Showdown</figcaption>
+					</figure>
+				</div>
+			</section>
+
 			<section id="about" class="about shell" aria-labelledby="about-title">
 				<p class="eyebrow about-label">About</p>
 				<div class="about-copy">
@@ -104,6 +120,13 @@ const year = new Date().getFullYear();
 	.text-link, .project-link { margin-top:auto; border-bottom:1px solid currentColor; padding-bottom:.28rem; font-weight:500; }
 	.project { color:#fff; overflow:hidden; }
 	.project-ardu { background:var(--ardu); }
+	.project-frankie { background:#211b33; color:#fff1df; }
+	.project-frankie .project-inner { padding-bottom:3.4rem; }
+	.project-frankie .project-label { color:#ffd18e; border-color:#aa8363; }
+	.project-frankie h2 { max-width:9ch; overflow-wrap:normal; }
+	.frankie-stage { margin:2.75rem 0 0; min-width:0; }
+	.frankie-stage img { display:block; width:100%; height:auto; border:1px solid #73627f; border-radius:.6rem; box-shadow:0 1.3rem 3rem #14102188; image-rendering:pixelated; }
+	.frankie-stage figcaption { margin-top:.85rem; color:#e7d2e7; font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; }
 	.project-squashr { background:var(--squashr); }
 	.project-inner { padding-block:3.4rem 0; }
 	.project-copy { position:relative; z-index:2; }
@@ -144,6 +167,8 @@ const year = new Date().getFullYear();
 		.hero .text-link { display:inline-block; margin-top:2rem; }
 		.project-inner { min-height:50rem; padding-block:6rem; display:grid; grid-template-columns:.9fr 1.1fr; gap:5rem; align-items:center; }
 		.project-squashr .project-copy { order:2; }
+		.project-frankie .project-inner { min-height:36rem; padding-block:5rem; }
+		.frankie-stage { margin:0; }
 		.project h2 { font-size:clamp(4.3rem,6.4vw,6.8rem); }
 		.product-stage { height:38rem; margin:0; overflow:visible; }
 		.ardu-stage img { width:26rem; right:8%; }
